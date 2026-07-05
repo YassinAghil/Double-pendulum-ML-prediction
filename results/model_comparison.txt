@@ -1,0 +1,37 @@
+
+Model Comparison
+----------------
+
+Dataset:
+double_pen_dataset_medium.npz
+
+Task:
+Use the first 200 time steps of theta1 and theta2 to predict theta2 at time step 500.
+
+Train/Test Split:
+80% training, 20% testing
+random_state = 42
+
+Random Forest Results:
+MSE: 0.0028920735462488237
+R^2: 0.9875704680253325
+
+SVR Results:
+MSE: 4.882865585394638e-05
+R^2: 0.9997901445694547
+
+Best model by R^2:
+SVR
+
+Best model by MSE:
+SVR
+
+Saved Plots:
+results/true_vs_predicted_rfr.png
+results/true_vs_predicted_svr.png
+results/model_mse_comparison.png
+results/model_r2_comparison.png
+
+Interpretation:
+SVR performed better on this generated dataset if it achieved both a lower MSE and a higher R^2.
+However, the dataset is limited to a narrow initial-angle range, so these results should be interpreted as a baseline experiment rather than a general solution to chaotic motion prediction.
